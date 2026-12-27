@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even and Odd Number Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>4. Even and Odd Number Filter</h2>
+
+        <input type="number" id="numInput" placeholder="Enter a number">
+
+        <button onclick="addNumber()">Add Number</button>
+
+        <p id="message"></p>
+
+        <button onclick="showEven()">Show Even</button>
+        <button onclick="showOdd()">Show Odd</button>
+        <button onclick="clearArray()">Clear</button>
+
+        <div class="box">
+            <h3>Original Array</h3>
+            <div id="original"></div>
+        </div>
+
+        <div class="result">
+
+            <div class="even">
+                <h3>Even Numbers</h3>
+                <div id="even"></div>
+            </div>
+
+            <div class="odd">
+                <h3>Odd Numbers</h3>
+                <div id="odd"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
